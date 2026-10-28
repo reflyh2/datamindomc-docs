@@ -137,6 +137,28 @@ Tab **Riwayat Terbit** mencatat setiap penerbitan: **Waktu terbit**, **Shift**, 
 
 Klik sebuah baris untuk membuka **Rincian Penerbitan**. Jendela itu menampilkan kurs **Beli sebelum**, **Beli sesudah**, **Jual sebelum**, dan **Jual sesudah** untuk setiap valas.
 
+## Membuat Laporan Persetujuan Penetapan Kurs
+
+Setiap penerbitan bisa dibuatkan **Laporan Persetujuan Penetapan Kurs** sebagai dokumen resmi penetapan kurs.
+
+1. Buka tab **Riwayat Terbit**, lalu klik ikon laporan di ujung baris penerbitan.
+2. Isi form laporan:
+   - **Kantor**, terisi otomatis dengan nama dan alamat cabang penerbit.
+   - **Sumber kurs**: pilih satu atau lebih dari **Reuters**, **Bloomberg**, **Kurs BI (JISDOR)**, dan **Lainnya**. Bila memilih **Lainnya**, tulis sumbernya di **Sumber kurs lainnya**.
+   - **Kondisi pasar** dan **Kebijakan margin** (**Sesuai ketentuan standar** atau **Disesuaikan**).
+   - **Sumber kurs di tabel**, misalnya *Kurs BRI / JISDOR*. Teks ini tercetak di kolom Sumber Kurs pada setiap baris.
+   - **Lampiran** (**Bukti sumber kurs**, **Kertas Kerja Penetapan Kurs**) dan **Catatan**.
+   - Nama dan jabatan penanda tangan **Dibuat**, **Diverifikasi**, dan **Disetujui**. **Dibuat** terisi nama dan jabatan penerbit. Bila penerbitan memakai Persetujuan Atasan, nama **Disetujui** terisi nama atasan yang menyetujui.
+3. Klik **Simpan & Unduh PDF**, atau **Simpan** saja untuk mencetaknya nanti.
+
+Tabel kurs di laporan diambil dari penerbitan itu dan tidak bisa diubah: kurs beli, kurs jual, dan **Margin** (jual dikurangi beli) untuk setiap valas. Masa berlaku kurs dihitung dari waktu terbit sampai penerbitan berikutnya.
+
+Nomor dokumen, misalnya *0001/JVM/LPPK/2026*, diberikan saat laporan pertama kali disimpan. Nomornya berurutan per tahun dan tidak berubah walaupun laporan diubah lagi. Nomor itu tampil di kolom **No. laporan**, dan ikon PDF di sampingnya mengunduh ulang laporannya.
+
+Agar tidak mengisi ulang setiap kali, pilih **Jadikan bawaan untuk laporan berikutnya** sebelum menyimpan. Sumber kurs, kebijakan margin, lampiran, serta nama dan jabatan Diverifikasi dan Disetujui akan terisi otomatis di laporan berikutnya.
+
+Kop, kaki, dan warna aksen laporan mengikuti [Kop Surat & Dokumen](/pengaturan/pengaturan-dokumen). Ganti **Warna aksen** di sana untuk mengubah warna pita judul, nomor bagian, dan kepala tabel.
+
 ## Mencetak dan mengekspor kurs
 
 Klik **Ekspor** di atas tabel kurs, lalu pilih **Excel** atau **Cetak**. Isinya kurs **terbit** (bukan draf) dari shift di tab yang sedang dibuka: valas, beli, jual, selisih, dan waktu diperbarui.
