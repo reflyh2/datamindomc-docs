@@ -8,6 +8,8 @@ Menu: **Pelanggan → Skrining → Riwayat** (judul halaman: **Riwayat Skrining*
 
 Catatan setiap pemeriksaan yang menghasilkan kecocokan nama pelanggan dengan daftar DTTOT atau DPPSPM, beserta skor kemiripan, keputusan petugas, dan alasannya. Dipakai petugas kepatuhan untuk meninjau keputusan kasir dan sebagai bukti saat pemeriksaan regulator.
 
+Tab ini punya hak akses sendiri, **Riwayat Skrining**, terpisah dari DTTOT. Pengguna yang hanya diberi hak akses ini melihat tab Riwayat saja di halaman Skrining.
+
 ![Tab Riwayat: kotak ringkasan per tingkat kemiripan dan tabel Riwayat Skrining Nasabah](/pelanggan-skrining-riwayat.png)
 
 ## Isi halaman

@@ -20,7 +20,7 @@ Menu Skrining membuka satu halaman dengan lima tab:
 | [Matriks Resiko](/pelanggan/skrining/tingkat-resiko) | Skor risiko pelanggan per bulan |
 | [Riwayat](/pelanggan/skrining/riwayat) | Catatan setiap kecocokan nama dengan DTTOT atau DPPSPM, beserta keputusan petugas |
 
-Tab yang tampil mengikuti hak akses Anda. DTTOT, PEP, dan Riwayat tampil bersama, sedangkan DPPSPM dan Matriks Resiko punya hak akses sendiri.
+Tab yang tampil mengikuti hak akses Anda. DTTOT dan PEP tampil bersama, sedangkan DPPSPM, Matriks Resiko, dan Riwayat punya hak akses sendiri. Jadi, misalnya, petugas kepatuhan bisa diberi akses Riwayat saja tanpa membuka daftar DTTOT.
 
 ## Cara kerja skrining
 
