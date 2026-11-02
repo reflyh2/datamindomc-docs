@@ -17,7 +17,7 @@ Sebuah baris muncul di halaman ini bila **total faktur lunas satu nasabah dalam 
 | Dihitung per | Nasabah dan tanggal transaksi (periode) |
 | Cabang | Seluruh cabang perusahaan dijumlahkan |
 | Faktur yang dihitung | Hanya yang berstatus **Lunas** |
-| Tidak dihitung | Faktur batal, faktur stok awal, dan nasabah **Square Balance** (nasabah otomatis penutup periode) |
+| Tidak dihitung | Faktur batal, faktur stok awal, transaksi antar cabang, nasabah kategori **Money Changer**, dan nasabah **Square Balance** (nasabah otomatis penutup periode) |
 | Tenggat | 14 hari kerja sejak tanggal transaksi |
 
 Kolom **Dasar** menunjukkan asalnya: **Faktur tunggal**, atau **Akumulasi 3 faktur** bila beberapa faktur dijumlahkan. Akumulasi adalah bentuk yang paling perlu diperhatikan, karena transaksi yang dipecah-pecah justru yang ingin ditangkap aturan ini.
