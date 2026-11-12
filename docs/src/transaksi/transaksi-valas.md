@@ -40,7 +40,7 @@ Form untuk mencatat pembelian atau penjualan valas dengan satu pelanggan. Dipaka
 | **Jam Transaksi** | Hanya muncul bila **Jam Transaksi Manual** aktif. Terisi otomatis dengan jam sekarang (WIB) dan ikut berjalan sampai Anda mengubahnya. Kosongkan untuk memakai jam saat disimpan |
 | **Tipe Pelanggan** \* | Menentukan daftar pelanggan yang muncul saat Anda klik **Cari** |
 | **Pelanggan** \* | Klik **Cari**. Lihat [Memilih pelanggan](/alur-kerja/kasir#memilih-pelanggan) |
-| **Sumber Dana** \*, **Tujuan Transaksi** \* | Pilih dari daftar, atau ketik pilihan baru |
+| **Sumber Dana** \*, **Tujuan Transaksi** \* | Pilih dari daftar, atau ketik pilihan baru. Bila cabang punya [nilai default](/pengaturan/pengaturan-perusahaan/cabang#sumber-dana-tujuan-transaksi-default), keduanya sudah terisi; pastikan sesuai keterangan nasabah |
 | **Kurir** | Pilih bila valas diantar atau diambil kurir. Surat kuasa yang pernah diunggah untuk kurir dan pelanggan ini muncul otomatis |
 | **Beneficial Owner** | Muncul untuk pelanggan Corporate |
 | **Surat Kuasa** | Unggah berkasnya bila transaksi diwakilkan |

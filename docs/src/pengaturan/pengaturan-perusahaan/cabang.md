@@ -84,6 +84,18 @@ Kasir Default dicetak sebagai **Kasir** di faktur bila pada hari transaksi belum
 
 Bila **Nama Teller/Kasir Manual** di Pengaturan → Transaksi aktif dan kasir dipilih di form transaksi, pilihan itu yang dicetak.
 
+## Sumber Dana & Tujuan Transaksi Default
+
+Isian **Sumber Dana Default** dan **Tujuan Transaksi Default** ada di jendela **Tambah Cabang** maupun **Ubah Cabang**. Pilihannya sama dengan daftar Sumber Dana dan Tujuan Transaksi di form transaksi.
+
+Bila diisi, kedua kolom itu langsung terpilih setiap kali teller membuka **Buat Transaksi Valas** di cabang tersebut, termasuk setelah **Simpan & Buat Lagi**. Teller tetap bisa menggantinya per transaksi. Pilih **- Tidak ada -** agar kolomnya kosong seperti biasa.
+
+::: warning
+Sumber Dana dan Tujuan Transaksi adalah data CDD yang dilaporkan ke PPATK. Nilai default hanya mempercepat isian; teller tetap wajib mengonfirmasinya ke nasabah.
+:::
+
+Transaksi yang sudah tersimpan tidak berubah saat default cabang diganti.
+
 ## Lainnya
 
 Baca juga tentang [cara mengelola transaksi valas](/transaksi/transaksi-valas).
