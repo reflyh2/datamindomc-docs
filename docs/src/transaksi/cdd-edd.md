@@ -41,11 +41,20 @@ Kalau ada data pelanggan yang salah, perbaiki di [Daftar Pelanggan](/pelanggan/d
 
 Tabel di atas menjelaskan tata letak **Standar**. Perusahaan juga bisa memakai tata letak **Tabel Dua Kolom** (kolom Perorangan dan Perusahaan berdampingan, dengan warna dan catatan kaki sendiri). Tata letak ini diatur di [Pengaturan Dokumen](/pengaturan/pengaturan-dokumen#formulir-cdd-edd).
 
+### Mengubah alamat di formulir
+
+Kotak **Alamat pada formulir** di atas pratinjau sudah terisi alamat pelanggan. Ubah isinya bila alamat yang harus tercetak berbeda, misalnya alamat domisili yang tidak sama dengan alamat di identitas. Klik **Terapkan** untuk melihatnya di pratinjau, atau **Kembalikan** untuk kembali ke alamat pelanggan.
+
+- Perubahan ini hanya berlaku untuk cetakan tersebut. Data pelanggan tidak ikut berubah.
+- Kosongkan kotaknya bila alamat ingin ditulis tangan.
+- Kalau **Alamat** dicentang di **Kosongkan untuk Diisi Tangan** pada [Pengaturan Dokumen](/pengaturan/pengaturan-dokumen#formulir-cdd-edd), kotak ini tidak muncul dan alamat selalu dicetak kosong.
+
 ## Mencetak atau mengunduh
 
 1. Di **Transaksi → Daftar Transaksi**, klik ikon **Cetak CDD** atau **Cetak EDD** pada baris faktur.
-2. Klik **Print** untuk mencetak, atau **Download** untuk mengunduh PDF.
-3. Minta pelanggan menandatangani formulir, lalu arsipkan bersama salinan identitasnya.
+2. Bila perlu, ubah **Alamat pada formulir** (lihat [di atas](#mengubah-alamat-di-formulir)).
+3. Klik **Print** untuk mencetak, atau **Download** untuk mengunduh PDF. Alamat yang tercetak adalah isi kotak alamat saat itu.
+4. Minta pelanggan menandatangani formulir, lalu arsipkan bersama salinan identitasnya.
 
 Ikon ini hanya ada untuk faktur yang tidak batal dengan pelanggan Retail, Corporate, Money Changer, atau Bank.
 

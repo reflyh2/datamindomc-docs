@@ -112,10 +112,13 @@ Pilih **Tata Letak** formulir uji tuntas nasabah. Pilihan ini berlaku untuk form
 - **Standar — label dan isian satu kolom**: formulir bawaan ValasPro.
 - **Tabel Dua Kolom — perorangan & perusahaan berdampingan**: identitas pelanggan dicetak dalam tabel dengan kolom **Perorangan** dan **Perusahaan**, disusul **Informasi Lainnya**, **Beneficial Owner**, serta kolom tanda tangan **TTD Officer**, **Admin Officer**, dan **TTD Customer**. Data pelanggan Retail masuk ke kolom Perorangan, sedangkan pelanggan Corporate, Money Changer, dan Bank masuk ke kolom Perusahaan. Pada formulir EDD ada tambahan baris **Jenis High Risk** dan **Metode Pembayaran**.
 
-Kalau memilih Tabel Dua Kolom, muncul dua isian lagi:
+**Kosongkan untuk Diisi Tangan** berlaku untuk kedua tata letak. Centang kolom yang ingin dicetak kosong walaupun datanya sudah ada, supaya nasabah menulisnya sendiri di formulir. Pilihannya: **Sumber Dana**, **Tujuan Transaksi**, **Pekerjaan**, **Jenis & Nomor Identitas**, **Alamat**, **Tempat & Tanggal Lahir**, **Jenis Kelamin**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**. Tidak semua kolom ada di setiap tata letak. **Pekerjaan**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**, misalnya, hanya ada di Tabel Dua Kolom.
+
+Kalau memilih Tabel Dua Kolom, muncul isian tambahan:
 
 - **Warna Formulir**: warna pita judul bagian, misalnya kuning `#fdd85d`. Kosongkan untuk memakai Warna Aksen kop. Warna teks pada pita menyesuaikan otomatis supaya tetap terbaca.
 - **Catatan Kaki Formulir**: kalimat kecil di bawah kolom tanda tangan. Penanda seperti `{perusahaan}` bisa dipakai di sini. Kosongkan untuk memakai kalimat contoh.
+- **Label Kolom TTD 1–3**: judul tiga kolom tanda tangan, dari kiri ke kanan, misalnya `Kasir` atau `Manajer`. Bawaannya **TTD Officer**, **Admin Officer** dan **TTD Customer**. Kolom yang dikosongkan memakai label bawaannya.
 
 Kop di atas formulir tetap mengikuti pengaturan **Kop Surat**. Hasilnya bisa dilihat di tab **Formulir** pada Pratinjau.
 
