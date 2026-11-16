@@ -115,6 +115,7 @@ Desain siap pakai:
 - **Standar — label dan isian satu kolom**: formulir bawaan ValasPro.
 - **Tabel Dua Kolom — perorangan & perusahaan berdampingan**: identitas pelanggan dicetak dalam tabel dengan kolom **Perorangan** dan **Perusahaan**, disusul **Informasi Lainnya**, **Beneficial Owner**, serta kolom tanda tangan **TTD Officer**, **Admin Officer**, dan **TTD Customer**. Data pelanggan Retail masuk ke kolom Perorangan, sedangkan pelanggan Corporate, Money Changer, dan Bank masuk ke kolom Perusahaan. Pada formulir EDD ada tambahan baris **Jenis High Risk** dan **Metode Pembayaran**.
 - **Formulir Bagian A–E**: formulir bergaya dokumen Word yang lazim dipakai money changer, berupa tabel label dan isian per bagian: **A. Data Nasabah**, **B. Informasi Keuangan** (EDD: **B. Profil Risiko**), **C. Dokumen yang Dilampirkan** (kotak centang untuk petugas), **D. Pernyataan Nasabah** dengan tempat tanda tangan nasabah, dan **E. Bagian Khusus (Internal Use Only)** untuk petugas verifikasi. Data yang tidak dicatat ValasPro, seperti Status Perkawinan, Jabatan, dan Estimasi Penghasilan, dicetak kosong untuk ditulis tangan. Kalimat pernyataan memakai nama perusahaan Anda.
+  Untuk pelanggan **Corporate**, **Money Changer**, dan **Bank**, formulir ini otomatis memakai versi korporasi: **A. Data Perusahaan** (nama, bentuk badan hukum, NIB/izin usaha, NPWP, alamat, telepon, email, bidang usaha), **B. Data Pemilik/Pengurus**, **C. Informasi Keuangan & Transaksi** (EDD: **C. Profil Risiko & EDD**), **D. Dokumen yang Dilampirkan**, **E. Pernyataan Perusahaan** dengan tempat tanda tangan dan cap perusahaan, serta **F. Bagian Khusus (Internal Use Only)**. Data pemilik/pengurus, nomor akta, dan pertanyaan risiko dicetak kosong untuk diisi.
 
 **Kosongkan untuk Diisi Tangan** berlaku untuk semua tata letak. Centang kolom yang ingin dicetak kosong walaupun datanya sudah ada, supaya nasabah menulisnya sendiri di formulir. Pilihannya: **Sumber Dana**, **Tujuan Transaksi**, **Pekerjaan**, **Jenis & Nomor Identitas**, **Alamat**, **Tempat & Tanggal Lahir**, **Jenis Kelamin**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**. Tidak semua kolom ada di setiap tata letak. **Pekerjaan**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**, misalnya, hanya ada di Tabel Dua Kolom dan Formulir Bagian A–E.
 
@@ -133,7 +134,7 @@ Pilih kartu **Template Word milik sendiri** bila perusahaan Anda sudah punya for
 1. Buka formulir Anda di Microsoft Word.
 2. Di tempat data harus muncul, ketik penanda, misalnya `${nama}` setelah "Nama Nasabah :". Daftar lengkapnya ada di **Daftar penanda** di halaman ini. Klik penanda untuk menyalinnya, lalu tempel di Word.
 3. Simpan sebagai **Dokumen Word (.docx)**.
-4. Unggah berkasnya di **Template CDD** dan/atau **Template EDD**, lalu klik **Simpan**.
+4. Unggah berkasnya di **Template CDD** dan/atau **Template EDD**, lalu klik **Simpan**. Bila formulir untuk nasabah perusahaan berbeda, unggah juga **Template CDD Korporasi** dan/atau **Template EDD Korporasi**. Template Korporasi dipakai untuk pelanggan Corporate, Money Changer, dan Bank. Kalau dikosongkan, pelanggan tersebut memakai Template CDD/EDD biasa.
 
 Tips:
 
