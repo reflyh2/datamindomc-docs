@@ -39,7 +39,9 @@ Contoh formulir EDD:
 
 Kalau ada data pelanggan yang salah, perbaiki di [Daftar Pelanggan](/pelanggan/daftar-pelanggan), lalu buka formulirnya lagi.
 
-Tabel di atas menjelaskan tata letak **Standar**. Perusahaan juga bisa memakai tata letak **Tabel Dua Kolom** (kolom Perorangan dan Perusahaan berdampingan, dengan warna dan catatan kaki sendiri). Tata letak ini diatur di [Pengaturan Dokumen](/pengaturan/pengaturan-dokumen#formulir-cdd-edd).
+Tabel di atas menjelaskan tata letak **Standar**. Perusahaan juga bisa memakai tata letak **Tabel Dua Kolom** (kolom Perorangan dan Perusahaan berdampingan, dengan warna dan catatan kaki sendiri) atau **Formulir Bagian A–E** (Data Nasabah, Informasi Keuangan atau Profil Risiko, Dokumen, Pernyataan Nasabah, dan Bagian Khusus untuk petugas). Tata letak ini diatur di [Pengaturan Dokumen](/pengaturan/pengaturan-dokumen#formulir-cdd-edd).
+
+Perusahaan yang sudah punya formulir sendiri di Word bisa memakai **Template Word milik sendiri** (lihat [Pengaturan Dokumen](/pengaturan/pengaturan-dokumen#template-word-milik-sendiri)). Halaman formulir lalu menampilkan tabel **Data**, **Penanda**, dan **Isi** sebagai ganti pratinjau, supaya Anda bisa memeriksa data yang akan diisikan.
 
 ### Mengubah alamat di formulir
 
@@ -54,6 +56,7 @@ Kotak **Alamat pada formulir** di atas pratinjau sudah terisi alamat pelanggan. 
 1. Di **Transaksi → Daftar Transaksi**, klik ikon **Cetak CDD** atau **Cetak EDD** pada baris faktur.
 2. Bila perlu, ubah **Alamat pada formulir** (lihat [di atas](#mengubah-alamat-di-formulir)).
 3. Klik **Print** untuk mencetak, atau **Download** untuk mengunduh PDF. Alamat yang tercetak adalah isi kotak alamat saat itu.
+   Dengan template Word, tombolnya hanya **Unduh Word**. Buka berkas yang terunduh di Microsoft Word, lalu cetak dari sana.
 4. Minta pelanggan menandatangani formulir, lalu arsipkan bersama salinan identitasnya.
 
 Ikon ini hanya ada untuk faktur yang tidak batal dengan pelanggan Retail, Corporate, Money Changer, atau Bank.

@@ -83,6 +83,7 @@ Pilih **Mode Kop**:
   - **Judul Kop** dan **Slogan**
   - **Baris Kop**, **Posisi**, **Ukuran Judul** (Kecil, Sedang, Besar) dan **Gaya Garis** (Ganda, Tunggal, Tebal-tipis)
   - **Warna Aksen**, dan **Garis Pemisah** di bawah kop
+  - **Posisi**: **Rata tengah** (logo di atas judul), **Logo di kiri, teks di sampingnya**, atau **Logo di kiri, teks rata kanan** (nama perusahaan dan alamat menempel ke tepi kanan, seperti kop surat Word pada umumnya)
 - **Gambar — unggah kop yang sudah jadi**: unggah satu gambar kop di **Berkas Kop**, lalu atur **Tinggi Kop (px)**.
 
 Di **Baris Kop** Anda bisa mengklik penanda di bawahnya untuk menyisipkan data yang terisi otomatis: `{perusahaan}`, `{alamat}`, `{telepon}`, `{email}`, `{npwp}`, `{cabang}`, `{kota}`, dan `{izin}` (nomor izin perusahaan). Alamat, telepon, dan kota diambil dari cabang yang mencetak dokumen. Baris yang semua penandanya kosong tidak dicetak.
@@ -107,12 +108,15 @@ Formulir CDD dan EDD tidak ikut mencetak blok ini karena sudah punya kolom tanda
 
 ### Formulir CDD/EDD
 
-Pilih **Tata Letak** formulir uji tuntas nasabah. Pilihan ini berlaku untuk formulir CDD maupun EDD.
+Pilih **Tata Letak** formulir uji tuntas nasabah. Pilihan ini berlaku untuk formulir CDD maupun EDD. Seperti Template Invoice, ada dua kartu: **Template siap pakai** (pilih salah satu desain di bawah, dicetak sebagai PDF) dan **Template Word milik sendiri** (lihat di bawah).
+
+Desain siap pakai:
 
 - **Standar — label dan isian satu kolom**: formulir bawaan ValasPro.
 - **Tabel Dua Kolom — perorangan & perusahaan berdampingan**: identitas pelanggan dicetak dalam tabel dengan kolom **Perorangan** dan **Perusahaan**, disusul **Informasi Lainnya**, **Beneficial Owner**, serta kolom tanda tangan **TTD Officer**, **Admin Officer**, dan **TTD Customer**. Data pelanggan Retail masuk ke kolom Perorangan, sedangkan pelanggan Corporate, Money Changer, dan Bank masuk ke kolom Perusahaan. Pada formulir EDD ada tambahan baris **Jenis High Risk** dan **Metode Pembayaran**.
+- **Formulir Bagian A–E**: formulir bergaya dokumen Word yang lazim dipakai money changer, berupa tabel label dan isian per bagian: **A. Data Nasabah**, **B. Informasi Keuangan** (EDD: **B. Profil Risiko**), **C. Dokumen yang Dilampirkan** (kotak centang untuk petugas), **D. Pernyataan Nasabah** dengan tempat tanda tangan nasabah, dan **E. Bagian Khusus (Internal Use Only)** untuk petugas verifikasi. Data yang tidak dicatat ValasPro, seperti Status Perkawinan, Jabatan, dan Estimasi Penghasilan, dicetak kosong untuk ditulis tangan. Kalimat pernyataan memakai nama perusahaan Anda.
 
-**Kosongkan untuk Diisi Tangan** berlaku untuk kedua tata letak. Centang kolom yang ingin dicetak kosong walaupun datanya sudah ada, supaya nasabah menulisnya sendiri di formulir. Pilihannya: **Sumber Dana**, **Tujuan Transaksi**, **Pekerjaan**, **Jenis & Nomor Identitas**, **Alamat**, **Tempat & Tanggal Lahir**, **Jenis Kelamin**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**. Tidak semua kolom ada di setiap tata letak. **Pekerjaan**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**, misalnya, hanya ada di Tabel Dua Kolom.
+**Kosongkan untuk Diisi Tangan** berlaku untuk semua tata letak. Centang kolom yang ingin dicetak kosong walaupun datanya sudah ada, supaya nasabah menulisnya sendiri di formulir. Pilihannya: **Sumber Dana**, **Tujuan Transaksi**, **Pekerjaan**, **Jenis & Nomor Identitas**, **Alamat**, **Tempat & Tanggal Lahir**, **Jenis Kelamin**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**. Tidak semua kolom ada di setiap tata letak. **Pekerjaan**, **Kewarganegaraan**, **No. Telepon**, dan **NPWP**, misalnya, hanya ada di Tabel Dua Kolom dan Formulir Bagian A–E.
 
 Kalau memilih Tabel Dua Kolom, muncul isian tambahan:
 
@@ -122,11 +126,51 @@ Kalau memilih Tabel Dua Kolom, muncul isian tambahan:
 
 Kop di atas formulir tetap mengikuti pengaturan **Kop Surat**. Hasilnya bisa dilihat di tab **Formulir** pada Pratinjau.
 
+#### Template Word milik sendiri
+
+Pilih kartu **Template Word milik sendiri** bila perusahaan Anda sudah punya formulir CDD/EDD sendiri di Word. Formulir Anda dipakai apa adanya. Saat mencetak, ValasPro mengisi data transaksi ke dalamnya dan mengunduhnya sebagai berkas Word.
+
+1. Buka formulir Anda di Microsoft Word.
+2. Di tempat data harus muncul, ketik penanda, misalnya `${nama}` setelah "Nama Nasabah :". Daftar lengkapnya ada di **Daftar penanda** di halaman ini. Klik penanda untuk menyalinnya, lalu tempel di Word.
+3. Simpan sebagai **Dokumen Word (.docx)**.
+4. Unggah berkasnya di **Template CDD** dan/atau **Template EDD**, lalu klik **Simpan**.
+
+Tips:
+
+- Ketik atau tempel satu penanda sekaligus. Jangan menebalkan atau mewarnai hanya sebagian penanda, karena penandanya tidak akan dikenali.
+- Untuk kotak centang, pakai penanda `cek_`, misalnya `${cek_pria} Laki-laki ${cek_wanita} Perempuan`. Saat dicetak, penanda itu menjadi ☑ atau ☐.
+- Kolom yang dicentang di **Kosongkan untuk Diisi Tangan** tercetak kosong.
+- Berkas .doc (Word lama) dan PDF tidak bisa diunggah. Buka berkasnya di Word, lalu **Simpan Sebagai** .docx. Untuk PDF, Word bisa membukanya dan mengubahnya menjadi dokumen yang bisa diedit. Periksa susunannya sebelum menambahkan penanda.
+- Kalau ada penanda yang salah ketik, misalnya `${nma}`, muncul peringatan setelah Simpan. Penanda itu tercetak apa adanya sampai Anda memperbaikinya.
+- Jenis formulir yang belum punya template, misalnya EDD bila Anda hanya mengunggah Template CDD, memakai tata letak Standar.
+- Template bisa diunduh lagi lewat **Unduh template saat ini**, atau dihapus lewat **Hapus template CDD** / **Hapus template EDD**.
+
+| Penanda | Isi |
+|---|---|
+| `${nama}` | Nama nasabah |
+| `${jenis_identitas}`, `${no_identitas}` | Jenis (KTP, SIM, Paspor, …) dan nomor identitas |
+| `${alamat}` | Alamat. Bisa diubah di halaman cetak |
+| `${telepon}`, `${npwp}` | No. telepon, NPWP |
+| `${tempat_lahir}`, `${tanggal_lahir}` | Tempat dan tanggal lahir |
+| `${kewarganegaraan}`, `${pekerjaan}` | Kewarganegaraan, pekerjaan |
+| `${jenis_kelamin}` | Laki-laki / Perempuan |
+| `${sumber_dana}`, `${tujuan_transaksi}` | Dari isian form transaksi |
+| `${jenis_transaksi}` | Pembelian / Penjualan |
+| `${tanggal_transaksi}`, `${nominal}`, `${no_invoice}` | Tanggal, nominal (Rp), dan nomor faktur |
+| `${metode_pembayaran}` | Tunai / Transfer |
+| `${cabang}`, `${perusahaan}` | Nama cabang dan perusahaan Anda |
+| `${cek_ktp}` `${cek_sim}` `${cek_paspor}` `${cek_kitas}` `${cek_npwp}` | Kotak centang jenis identitas |
+| `${cek_pria}` `${cek_wanita}` | Kotak centang jenis kelamin |
+| `${cek_beli}` `${cek_jual}` | Kotak centang jenis transaksi |
+| `${cek_tunai}` `${cek_transfer}` | Kotak centang metode pembayaran |
+| `${cek_perorangan}` `${cek_perusahaan}` | Kotak centang jenis nasabah |
+| `${cek_pep}` `${cek_risiko_tinggi}` | Kotak centang nasabah PEP / pekerjaan berisiko tinggi |
+
 ### Menyimpan dan mengembalikan
 
 Klik **Simpan** untuk menerapkan pengaturan ke semua dokumen. Gambar yang sudah diunggah bisa dihapus lewat tautan di bawahnya, misalnya **Hapus logo kanan** atau **Hapus tanda tangan**.
 
-**Kembalikan ke bawaan** mengembalikan semua pengaturan kop, kaki dokumen, pengesahan, dan formulir CDD/EDD ke kondisi awal. Gambar yang sudah diunggah tidak dihapus, jadi bisa dipakai lagi kalau Anda memilih mode Terstruktur atau Gambar lagi.
+**Kembalikan ke bawaan** mengembalikan semua pengaturan kop, kaki dokumen, pengesahan, dan formulir CDD/EDD ke kondisi awal. Gambar dan template Word yang sudah diunggah tidak dihapus, jadi bisa dipakai lagi kalau Anda memilih mode Terstruktur atau Gambar lagi.
 
 ## Hak akses
 
