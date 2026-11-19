@@ -28,6 +28,15 @@ Skor ini mengisi tiga dari enam parameter penilaian risiko pelanggan:
 
 Tiga parameter lainnya (nominal, frekuensi, dan valas) dihitung otomatis dan tidak diatur di sini.
 
+## Nilai bawaan
+
+Tingkat bawaan pekerjaan dan kabupaten/kota mengikuti hasil penilaian risiko sektoral TPPU dan TPPT Bank Indonesia untuk KUPVA Bukan Bank. Bila suatu profil atau wilayah dinilai berbeda pada TPPU dan TPPT, yang dipakai tingkat yang lebih tinggi.
+
+- **Pekerjaan.** Tinggi: Karyawan Swasta, Wiraswasta, Pedagang, Perdagangan, dan pejabat negara (misalnya Anggota DPR-RI, Gubernur, Bupati). Menengah: TNI, Polri, PNS, Karyawan BUMN/BUMD, Pensiunan, Pegawai Bank/Money Changer, dan Mengurus Rumah Tangga. Pekerjaan lain Rendah.
+- **Kabupaten/Kota.** Penilaian BI berlaku per provinsi, jadi seluruh kabupaten/kota di provinsi itu mendapat tingkat yang sama. Tinggi: DKI Jakarta dan Kepulauan Riau. Menengah: Jawa Barat, Banten, Jawa Timur, Sumatera Utara, dan Papua. Provinsi lain Rendah.
+
+Kewarganegaraan mengikuti daftar negara berisiko tinggi FATF.
+
 ## Melihat daftar
 
 1. Buka **Eksternal → Lainnya → Master Risiko**.

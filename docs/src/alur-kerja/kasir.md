@@ -134,12 +134,16 @@ Klik **Cari** di kolom Pelanggan. Jendela **Cari Pelanggan** hanya menampilkan p
 
 ![Jendela Cari Pelanggan](/transaksi-valas-cari-pelanggan.png)
 
-Begitu pelanggan dipilih, aplikasi langsung memeriksa empat hal dan menampilkan hasilnya di panel **Status Kepatuhan** di atas form:
+Begitu pelanggan dipilih, panel **Status Kepatuhan** muncul di atas form. Sebelum pelanggan dipilih, panel ini belum tampil. Isinya empat kotak:
 
-1. **Nilai Underlying Bulan ini**, yaitu total pembelian valas pelanggan bulan ini dalam USD, dibandingkan dengan **Limit Underlying**.
-2. Kemiripan nama dengan daftar pengawasan (DTTOT dan sejenisnya).
-3. Status **PEP**.
-4. **Blacklist** internal perusahaan.
+1. **Underlying Bulan Ini**, yaitu total pembelian valas pelanggan bulan ini dalam USD, dibandingkan dengan limit underlying.
+2. **DTTOT / DPPSPM**, yaitu kecocokan nama atau nomor identitas dengan daftar pengawasan.
+3. **PEP**.
+4. **Tingkat Risiko** pelanggan retail (lihat di bawah).
+
+Kotak bertanda centang hijau berarti tidak ada temuan. Kotak kuning perlu diperhatikan, dan kotak merah perlu ditindaklanjuti. Pojok kanan atas panel meringkasnya, misalnya *Tidak ada temuan* atau *1 perlu tindakan · 2 perlu perhatian*. Kotak bertuliskan *Tidak berlaku* atau *Tidak dinilai* berarti pemeriksaan itu tidak berlaku untuk tipe pelanggan tersebut.
+
+Pelanggan yang diblacklist dengan tipe diblokir tetap tidak bisa bertransaksi: tombol **Simpan** terkunci dengan keterangan *Pelanggan diblokir daftar internal — transaksi tidak dapat disimpan.* di samping tombol Simpan bagian bawah.
 
 **Baca panel ini sebelum melanjutkan.** Pemeriksaan tidak dijalankan untuk tipe pelanggan Antar Cabang dan Square Balance.
 
@@ -160,6 +164,15 @@ NPWP wajib ada kalau suatu saat pelanggan perlu didaftarkan dokumen underlying. 
 ::: tip Pilih pekerjaan dengan benar
 **Pekerjaan** menentukan tingkat risiko pelanggan. Pekerjaan berisiko tinggi membuat formulir pelanggan otomatis menjadi **EDD**.
 :::
+
+### Tingkat Risiko
+
+Untuk pelanggan retail, kotak **Tingkat Risiko** menampilkan tingkat dan totalnya, misalnya *Menengah · 9/18*. Kotaknya merah untuk **Tinggi**, kuning untuk **Menengah**, dan bercentang hijau untuk **Rendah**. Klik **Lihat rincian** di kotak itu untuk membuka **Rincian Tingkat Risiko**. Jendela ini memuat skor keenam parameter (Nominal, Frekuensi, PEP / Pekerjaan, Valas, Kota Cabang, dan Negara), dasar penilaian masing-masing (misalnya pekerjaan dan tingkat risikonya, atau valas yang ditransaksikan bulan ini), serta ambang skornya.
+
+- Bila pelanggan sudah bertransaksi bulan ini, angkanya sama dengan [Matriks Resiko](/pelanggan/skrining/tingkat-resiko).
+- Bila belum, kotak itu bertuliskan *Dari profil · belum bertransaksi*. Penilaiannya memakai pekerjaan atau status PEP, kewarganegaraan, dan kabupaten/kota cabang Anda. Nominal, Frekuensi, dan Valas bernilai 1.
+
+Tingkat risiko hanya informasi dan tidak mengunci tombol **Simpan**. Rinciannya bisa dibuka semua pengguna form transaksi, termasuk untuk pelanggan yang belum masuk Matriks Resiko.
 
 ### Indikasi DTTOT
 

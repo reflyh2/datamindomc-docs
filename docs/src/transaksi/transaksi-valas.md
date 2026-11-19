@@ -10,7 +10,7 @@ Form untuk mencatat pembelian atau penjualan valas dengan satu pelanggan. Dipaka
 
 <Alur :langkah="[
   { judul: 'Pilih tipe transaksi dan pelanggan', ket: 'Pembelian atau Penjualan, lalu Cari pelanggan atau tambah pelanggan baru.' },
-  { judul: 'Baca Status Kepatuhan', ket: 'Underlying, kemiripan DTTOT, PEP, dan blacklist dicek otomatis begitu pelanggan dipilih.', nada: 'warn' },
+  { judul: 'Baca Status Kepatuhan', ket: 'Underlying, kemiripan DTTOT, PEP, dan tingkat risiko dicek otomatis begitu pelanggan dipilih.', nada: 'warn' },
   { judul: 'Isi Data Valas', ket: 'Ketik kode valas, isi jumlah, lalu Enter. Ulangi untuk valas lain.' },
   { judul: 'Simpan', ket: 'Jawab konfirmasi dengan OK. Faktur terbit dengan status Belum Bayar.', cabang: [
     { jika: 'Berikutnya', judul: 'Bayar di Pembayaran Valas', nada: 'ok' },
@@ -24,7 +24,7 @@ Form untuk mencatat pembelian atau penjualan valas dengan satu pelanggan. Dipaka
 | Bagian | Isi |
 |---|---|
 | Judul form | Label **Pembelian** (hijau) atau **Penjualan** (merah) mengikuti Tipe Transaksi. Tombol **Simpan** dan **Simpan & Buat Lagi** ada di kanan atas dan di bawah form |
-| **Status Kepatuhan** | Hasil pemeriksaan pelanggan: **Nilai Underlying Bulan ini** dibandingkan **Limit Underlying**, serta peringatan DTTOT, PEP, dan blacklist bila ada |
+| **Status Kepatuhan** | Muncul setelah pelanggan dipilih. Empat kotak hasil pemeriksaan: **Underlying Bulan Ini**, **DTTOT / DPPSPM**, **PEP**, dan **Tingkat Risiko** ([penjelasan](/alur-kerja/kasir#pelanggan-lama)) |
 | **Informasi Umum** | Tipe transaksi, pelanggan, sumber dana, tujuan transaksi, dan rincian tambahan |
 | **Data Valas** | Tempat memilih valas dan mengisi jumlah, kurs, serta sub total sebelum ditambahkan ke tabel |
 | **Rekening Bank** | Muncul setelah pelanggan dipilih. Isi bila transaksi dibayar lewat transfer |
@@ -94,7 +94,7 @@ Faktur baru berstatus **Belum Bayar**. Stok brankas dan kas baru bergerak setela
 | *Stok valas USD tidak mencukupi pada/sesudah tanggal transaksi (tersedia …)* atau *Jumlah penjualan valas USD melebihi stok yang tersedia* | Stok kurang dari jumlah yang dijual | Kurangi jumlahnya, atau minta tambahan stok lewat **Inventori → Pindah Pecahan** |
 | *Rate Pembelian harus diotorisasi* / *Rate Penjualan harus diotorisasi* | Kurs terlalu jauh dari kurs terbit | Minta supervisor mengisi nama pengguna dan kata sandi di **Identifikasi Petugas Otorisasi** |
 | Tombol Simpan nonaktif: *Serah terima kasir sedang berlangsung — transaksi tidak dapat disimpan.* | Ada serah terima yang belum diterima | Tunggu sampai serah terima diterima atau ditolak |
-| *Diblokir! Pelanggan ini diblacklist (tipe diblokir)…* | Pelanggan diblokir perusahaan | Arahkan pelanggan ke petugas kepatuhan |
+| Tombol Simpan nonaktif: *Pelanggan diblokir daftar internal — transaksi tidak dapat disimpan.* | Pelanggan diblokir perusahaan | Arahkan pelanggan ke petugas kepatuhan |
 
 ## Terkait
 
