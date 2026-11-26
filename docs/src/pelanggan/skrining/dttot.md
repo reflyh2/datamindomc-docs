@@ -42,7 +42,7 @@ Klik **Ekspor**, lalu pilih formatnya. Lihat [Tabel, Filter, dan Ekspor](/mulai/
 ## Aturan
 
 - **Satu daftar untuk semua perusahaan.** DTTOT adalah daftar nasional. Karena itu, mengubah, menghapus, dan mengimpor daftar hanya bisa dilakukan oleh pengelola sistem ValasPro. Bila daftar terlihat belum diperbarui, hubungi pengelola.
-- **Impor memperbarui menurut Kode.** Pengelola mengunggah berkas CSV terbaru lewat **Impor Daftar DTTOT**. Entri yang **Kode**-nya sudah ada diperbarui, kode baru ditambahkan, jadi mengimpor ulang berkas yang sama tidak menggandakan daftar. Entri yang sudah dicabut PPATK tidak hilang dengan sendirinya; pengelola menghapusnya satu per satu.
+- **Impor memperbarui menurut Kode.** Pengelola mengunggah berkas CSV terbaru lewat **Impor Daftar DTTOT**. Entri yang **Kode**-nya sudah ada diperbarui, kode baru ditambahkan, jadi mengimpor ulang berkas yang sama tidak menggandakan daftar. Untuk terbitan baru, centang **Ganti seluruh daftar**: semua entri dihapus lalu diisi dari berkas, sehingga entri yang sudah dicabut ikut hilang. Bila impor gagal, daftar lama tetap utuh. Riwayat skrining yang sudah tercatat tidak terpengaruh.
 - **Pencocokan berdasarkan kemiripan nama.** Nama yang umum bisa ikut tersaring. Petugas tetap harus membandingkan tanggal lahir, alamat, dan kewarganegaraan. Lihat [Cara kerja skrining](/pelanggan/skrining/ringkasan#cara-kerja-skrining).
 
 ## Sumber data
