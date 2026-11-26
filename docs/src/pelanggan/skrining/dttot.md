@@ -23,6 +23,7 @@ Daftar Terduga Teroris dan Organisasi Teroris terbitan Kepolisian RI melalui PPA
 | **Terduga** | **Orang** atau **Korporasi** |
 | **Kode** | Kode entri dari PPATK |
 | **W N** | Kewarganegaraan |
+| **Sumber data** | Di bawah tabel: nomor surat Kepolisian RI dan tautan ke halaman DTTOT di situs PPATK |
 
 Klik **⋮ → Detail** di ujung baris untuk melihat seluruh data satu entri.
 
@@ -41,8 +42,17 @@ Klik **Ekspor**, lalu pilih formatnya. Lihat [Tabel, Filter, dan Ekspor](/mulai/
 ## Aturan
 
 - **Satu daftar untuk semua perusahaan.** DTTOT adalah daftar nasional. Karena itu, mengubah, menghapus, dan mengimpor daftar hanya bisa dilakukan oleh pengelola sistem ValasPro. Bila daftar terlihat belum diperbarui, hubungi pengelola.
-- **Impor menggantikan seluruh daftar.** Pengelola mengunggah berkas CSV terbaru lewat **Impor Daftar DTTOT**, dan isinya menggantikan daftar lama.
+- **Impor memperbarui menurut Kode.** Pengelola mengunggah berkas CSV terbaru lewat **Impor Daftar DTTOT**. Entri yang **Kode**-nya sudah ada diperbarui, kode baru ditambahkan, jadi mengimpor ulang berkas yang sama tidak menggandakan daftar. Entri yang sudah dicabut PPATK tidak hilang dengan sendirinya; pengelola menghapusnya satu per satu.
 - **Pencocokan berdasarkan kemiripan nama.** Nama yang umum bisa ikut tersaring. Petugas tetap harus membandingkan tanggal lahir, alamat, dan kewarganegaraan. Lihat [Cara kerja skrining](/pelanggan/skrining/ringkasan#cara-kerja-skrining).
+
+## Sumber data
+
+Daftar yang dipakai ValasPro berasal dari:
+
+- Surat Kepolisian Negara Republik Indonesia Nomor: DTTOT/P-25.a/XI/RES.6.1./2026
+- [Situs resmi PPATK — Daftar Terduga Teroris dan Organisasi Teroris (DTTOT)](https://www.ppatk.go.id/dalam_negeri/read/1400/daftar-terduga-teroris-dan-organisasi-teroris-dttot.html)
+
+Gunakan halaman PPATK tersebut untuk mengecek apakah ada terbitan yang lebih baru dari daftar di ValasPro.
 
 ## Jika gagal
 
