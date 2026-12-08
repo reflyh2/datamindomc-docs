@@ -6,6 +6,12 @@ outline: [2, 3]
 
 Saat perusahaan baru mulai memakai ValasPro, isi brankas dan rekening bank belum tercatat. Stok Valas, Kas IDR dan saldo bank masih nol. Akibatnya penjualan pertama ditolak karena stok tidak cukup, dan pembayaran lewat bank tidak punya saldo.
 
+::: tip Cara termudah: menu Saldo Awal
+Bila jabatan Anda punya akses ke **Pengaturan → [Saldo Awal](/pengaturan/saldo-awal)**, isi stok valas, kas IDR dan bank di sana dalam satu halaman. Jurnal modal dan faktur pembelian dibuat otomatis. Stok valas langsung dicatat dari Modal, jadi saldo Kas IDR cukup diisi sebesar uang tunai.
+
+Halaman ini menjelaskan cara manual lewat jurnal dan transaksi. **Pilih salah satu cara untuk setiap cabang, jangan dicampur.** Cara manual menambahkan nilai stok valas ke jurnal Kas IDR, sedangkan menu Saldo Awal tidak.
+:::
+
 Ada tiga saldo awal yang perlu dicatat:
 
 | Saldo awal | Cara mencatat |
@@ -194,7 +200,7 @@ Rekening bank yang dipakai bersama beberapa cabang cukup dicatat saldonya sekali
 | Kesalahan | Yang dilakukan |
 |---|---|
 | Jumlah atau kurs salah, faktur **belum dibayar** | Ubah atau hapus faktur di [Daftar Transaksi](/transaksi/daftar-transaksi) |
-| Jumlah atau kurs salah, faktur **sudah dibayar** | Klik **Reset pembayaran** di Daftar Transaksi, perbaiki fakturnya, lalu bayar lagi |
+| Jumlah atau kurs salah, faktur **sudah dibayar** | Klik **Reset pembayaran** di Daftar Transaksi, perbaiki fakturnya, lalu bayar lagi. Di mode HPP, bila valasnya sudah terjual, pakai [Koreksi faktur](/transaksi/daftar-transaksi#mengoreksi-faktur-beli-yang-sudah-lunas-mode-hpp) |
 | Nilai jurnal modal salah, atau salah memilih akun | Ubah jurnal Kas Masuk itu di [Jurnal](/keuangan/jurnal), selama tanggalnya belum ditutup buku |
 | Faktur stok awal dibatalkan | Faktur tercatat di [Transaksi Batal](/transaksi/transaksi-batal) dengan asal **Square** |
 
