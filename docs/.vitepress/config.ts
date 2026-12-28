@@ -225,6 +225,7 @@ export default defineConfig({
           },
           { text: "Umum", link: "/pengaturan/pengaturan-umum" },
           { text: "Dokumen", link: "/pengaturan/pengaturan-dokumen" },
+          { text: "Saldo Awal", link: "/pengaturan/saldo-awal" },
           { text: "Hari Libur", link: "/pengaturan/hari-libur" },
           { text: "Pindah Cabang", link: "/pengaturan/pindah-cabang" },
         ],
